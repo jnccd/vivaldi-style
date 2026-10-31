@@ -1,17 +1,26 @@
-/* Make bar fade to darker shade */
+/* Make bar fade to darker shade (Main Video Player) */
 div.ytp-play-progress {
   background: linear-gradient(
     to right,
     rgb(255, 0, 51) 80%,
     rgb(194, 0, 0) 100%
-  );
+  ) !important;
 }
 div.ytProgressBarLineProgressBarPlayed {
   background: linear-gradient(
     to right,
     rgb(255, 0, 51) 80%,
     rgb(194, 0, 0) 100%
-  );
+  ) !important;
+}
+
+/* Make bar fade to darker shade (Homepage Thumbnails) */
+.ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment {
+  background: linear-gradient(
+    to right,
+    rgb(255, 0, 51) 80%,
+    rgb(194, 0, 0) 100%
+  ) !important;
 }
 
 /* Player background in theatre mode */
