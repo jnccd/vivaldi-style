@@ -32,6 +32,7 @@ Stock vivaldi with a standard background image for comparison:
   - Go to `vivaldi:extensions`
   - Enable developer mode
   - Drag the `Extension` folder into the tab
+  - Includes a Twitter/X split-image merger: posts with 2+ photos get a 🔗 button (hover for controls, ↔ toggles horizontal/grid when 4 images)
 - **Page Actions**
   - Copy action css to `%LocalAppData%\Vivaldi\Application\${CurrentVivaldiVersion}\resources\vivaldi\user_files` / equivalent linux path
   - Yes, you have to do this every update :)

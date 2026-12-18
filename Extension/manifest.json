@@ -2,12 +2,12 @@
   "manifest_version": 3,
   
   "name": "Jnccd Overrides",
-  "version": "0.0.69",
+  "version": "0.0.70",
   "description": "Does some sick shit",
 
   "content_scripts": [{
     "css": ["styles.css"],
-    "js": ["content.js"],
+    "js": ["content.js", "twitter-merger.js"],
     "matches": ["<all_urls>"],
 	"all_frames": true
   }],
