@@ -23,6 +23,26 @@ div.ytProgressBarLineProgressBarPlayed {
   ) !important;
 }
 
+/* Make bar fade to darker shade (Chaptered progress bar, e.g. yt embeds in Discord)
+   The `background` shorthand with !important overrides the inline background-size /
+   background-position-x that YouTube sets per chapter segment, so the gradient is
+   stretched across the fill element itself (start of bar -> cursor) instead of being
+   rendered as a slice of a full-player-width gradient. */
+.ytChapteredProgressBarChapteredPlayerBarChapterSeen {
+  background-image: linear-gradient(
+    to right,
+    rgb(255, 0, 51) 80%,
+    rgb(194, 0, 0) 100%
+  ) !important;
+}
+.ytChapteredProgressBarChapteredPlayerBarFill {
+  background-image: linear-gradient(
+    to right,
+    rgb(255, 0, 51) 80%,
+    rgb(194, 0, 0) 100%
+  ) !important;
+}
+
 /* Player background in theatre mode */
 .html5-video-player {
   background-color: #0f0f0f !important;
